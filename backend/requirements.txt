@@ -5,4 +5,4 @@ Flask-Cors==4.0.1
 celery==5.4.0
 redis==5.0.4
 Flask-Caching==2.3.0
-eventlet==0.35.2
+eventlet==0.35.2 
