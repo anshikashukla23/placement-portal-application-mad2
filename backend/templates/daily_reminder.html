@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f4; padding: 20px; }
+        .container { background-color: #ffffff; padding: 20px; border-radius: 5px; box-shadow: 0px 0px 10px rgba(0,0,0,0.1); }
+        .header { color: #007bff; text-align: center; }
+        .drive-list { margin-top: 20px; }
+        .drive-item { margin-bottom: 15px; padding: 10px; border-left: 4px solid #28a745; background-color: #f9f9f9; }
+        .footer { margin-top: 30px; font-size: 12px; color: #888; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2 class="header">Daily Placement Updates</h2>
+        <p>Dear {{ student_name }},</p>
+        <p>Don't miss out on these active placement drives that are closing soon! Here is the latest from the Placement Portal:</p>
+        
+        <div class="drive-list">
+            {% for drive in active_drives %}
+            <div class="drive-item">
+                <h4>{{ drive.company.name }} - {{ drive.title }}</h4>
+                <p><strong>Deadline:</strong> {{ drive.deadline.strftime('%Y-%m-%d') }}</p>
+                <p><strong>Eligibility:</strong> {{ drive.eligibility }}</p>
+            </div>
+            {% else %}
+            <p>No active drives closing soon today.</p>
+            {% endfor %}
+        </div>
+        
+        <p>Log in to the Placement Portal to apply before the deadlines!</p>
+        
+        <div class="footer">
+            This is an automated message from the Placement Portal Application.
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f4; padding: 20px; }
+        .container { background-color: #ffffff; padding: 20px; border-radius: 5px; box-shadow: 0px 0px 10px rgba(0,0,0,0.1); }
+        .header { color: #dc3545; text-align: center; }
+        .stat-box { display: inline-block; width: 30%; padding: 15px; margin: 1%; background-color: #f8f9fa; text-align: center; border-radius: 5px; border: 1px solid #ddd; }
+        .stat-number { font-size: 24px; font-weight: bold; color: #333; }
+        .footer { margin-top: 30px; font-size: 12px; color: #888; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2 class="header">Monthly Platform Report - {{ month_name }}</h2>
+        <p>Dear Admin,</p>
+        <p>Here is the summary of activities on the Placement Portal for the month of {{ month_name }}:</p>
+        
+        <div>
+            <div class="stat-box">
+                <div class="stat-number">{{ drives_conducted }}</div>
+                <div>Number of Drives Conducted</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">{{ students_applied }}</div>
+                <div>Number of Students Applied</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">{{ students_selected }}</div>
+                <div>Number of Students Selected</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            This report is automatically generated on the 1st of every month by the Placement Portal Application.
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,48 @@
+# =========================
+# 🔹 Python / Flask
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+venv/
+.venv/
+env/
+backend/venv/
+
+instance/
+*.sqlite3
+*.db
+
+# =========================
+# 🔹 Celery
+# =========================
+celerybeat-schedule*
+celerybeat.pid
+
+# =========================
+# 🔹 Logs
+# =========================
+*.log
+
+# =========================
+# 🔹 Environment variables
+# =========================
+.env
+.env.*
+
+# =========================
+# 🔹 Node / Frontend
+# =========================
+node_modules/
+dist/
+build/
+
+# =========================
+# 🔹 IDE / OS
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
