@@ -12,7 +12,7 @@ from datetime import datetime, timedelta
 SMTP_SERVER = 'smtp.gmail.com'
 SMTP_PORT = 587
 SENDER_EMAIL = 'kanshikashukia235@gmail.com'
-SENDER_PASSWORD = 'oxdc lzid aqyh juxd'
+SENDER_PASSWORD = 'oxdc lzid aqyh juxd' 
 
 def send_email(to_email, subject, html_content):
     try:
