@@ -22,7 +22,7 @@ def init_database():
             db.session.commit()
             print("Admin user created successfully: admin / admin123")
         else:
-            print("Admin user already found in DB.")
+            print("Admin user already found in DB.") 
             
         print("Database Initialization Complete.")
 
