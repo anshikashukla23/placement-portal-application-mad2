@@ -2,7 +2,7 @@ from flask import Blueprint, jsonify, request, current_app
 from flask_jwt_extended import jwt_required, get_jwt_identity, get_jwt
 from models import db, User, Company, Student, Drive
 
-admin_bp = Blueprint('admin', __name__)
+admin_bp = Blueprint('admin', __name__) 
 
 def admin_required():
     claims = get_jwt()
