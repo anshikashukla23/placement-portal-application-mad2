@@ -51,4 +51,4 @@ class Application(db.Model):
     applied_on = db.Column(db.DateTime, default=datetime.utcnow)
     
     student = db.relationship('Student', backref=db.backref('applications', lazy=True))
-    drive = db.relationship('Drive', backref=db.backref('applications', lazy=True))
+    drive = db.relationship('Drive', backref=db.backref('applications', lazy=True)) 
