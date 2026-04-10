@@ -2,7 +2,7 @@
   <div class="mt-2">
     <div class="d-flex align-items-center mb-4">
       <h3 class="mb-0 text-dark me-2" style="font-weight: 500;">💼</h3>
-      <h3 class="mb-0 text-dark" style="font-weight: 500;">Manage Placement Drives</h3>
+      <h3 class="mb-0 text-dark" style="font-weight: 500;">Manage Placement Drives</h3> 
     </div>
     
     <div class="card shadow-sm border-0 rounded-1">
