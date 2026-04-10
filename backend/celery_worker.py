@@ -6,7 +6,7 @@ app = create_app()
 def make_celery(app):
     celery = Celery(
         app.import_name, 
-        backend='redis://localhost:6379/1', 
+        backend='redis://localhost:6379/1',  
         broker='redis://localhost:6379/2'
     )
     celery.conf.update(app.config)
