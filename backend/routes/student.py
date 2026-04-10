@@ -8,7 +8,7 @@ def get_student_profile(user_id):
     return Student.query.filter_by(user_id=user_id).first()
 
 @student_bp.route('/profile', methods=['GET'])
-@jwt_required()
+@jwt_required() 
 def get_profile():
     claims = get_jwt()
     if claims.get('role') != 'student':
