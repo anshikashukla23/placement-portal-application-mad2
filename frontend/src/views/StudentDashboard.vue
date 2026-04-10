@@ -10,7 +10,7 @@
     
     <div class="row">
       <div class="col-lg-4 mb-4">
-        <div class="card shadow-sm border-0 rounded-1 mb-4">
+        <div class="card shadow-sm border-0 rounded-1 mb-4"> 
           <div class="card-body p-4">
             <div class="d-flex justify-content-between align-items-center mb-3">
               <h6 class="mb-0 fw-bold px-1 text-primary">Your Profile</h6>
