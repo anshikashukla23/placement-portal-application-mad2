@@ -1,0 +1,19 @@
+﻿# placement-portal-application-mad2
+
+A full-stack Placement Portal built as part of MAD2, designed to manage student placements efficiently. The application provides a seamless interface for students and administrators to interact with job opportunities and placement data.
+
+🚀 Features
+👩‍🎓 Student & Admin Authentication
+🏢 Job Posting & Management
+📄 Apply to Jobs
+⚡ REST API using Flask
+🔄 Asynchronous Tasks using Celery
+🚀 Caching with Redis
+🛠️ Tech Stack
+Backend (API): Flask
+Frontend (UI): Vue.js
+Templating: Jinja2 (only for entry point)
+Styling: Bootstrap
+Database: SQLite
+Caching: Redis
+Background Jobs: Celery + Redis
