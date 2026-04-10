@@ -3,7 +3,7 @@ from . import auth_bp
 from models import db, User, Student, Company
 from werkzeug.security import generate_password_hash, check_password_hash
 from flask_jwt_extended import create_access_token
-from sqlalchemy.exc import IntegrityError
+from sqlalchemy.exc import IntegrityError 
 
 @auth_bp.route('/login', methods=['POST'])
 def login():
