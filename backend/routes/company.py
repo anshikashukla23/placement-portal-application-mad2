@@ -6,7 +6,7 @@ company_bp = Blueprint('company', __name__)
 
 def get_company_profile(user_id):
     return Company.query.filter_by(user_id=user_id).first()
-
+ 
 @company_bp.route('/drives', methods=['GET', 'POST'])
 @jwt_required()
 def handle_drives():
