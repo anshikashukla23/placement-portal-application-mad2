@@ -5,7 +5,7 @@
     <div class="row mb-5 text-center text-white">
       <div class="col-md-3 mb-3">
         <div class="card bg-primary border-0 rounded-1 shadow-sm py-2">
-          <div class="card-body">
+          <div class="card-body"> 
             <h2 class="display-6 fw-bold mb-1">{{ stats.students || 0 }}</h2>
             <div class="small">Students</div>
           </div>
