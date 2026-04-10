@@ -7,7 +7,7 @@
     
     <div class="row">
       <!-- Drives List -->
-      <div class="col-lg-7 mb-4">
+      <div class="col-lg-7 mb-4"> 
         <div class="card shadow-sm border-0 h-100">
           <div class="card-header bg-white border-bottom-0 d-flex justify-content-between align-items-center pt-4 pb-0">
             <h5 class="mb-0">Your Drives</h5>
